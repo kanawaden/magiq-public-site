@@ -2,7 +2,7 @@
 
 export const magiqContent = {
   meta: {
-    title: "MagiQ AI - Stop Chasing Dead Leads. Start Closing Winning Deals.",
+    title: "MagiQ AI - Sell Smarter. Close Faster.",
     description:
       "MagiQ AI predicts which prospects will actually buy before your first call. Get AI-generated sales strategies, decision-maker intelligence, and personalized outreach that converts.",
   },
